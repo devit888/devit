@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio - Devito</title>
+
+  <style>
+    body {
+      background-color: #0f0f0f;
+      color: #e5e5e5;
+      font-family: Poppins, sans-serif;
+      margin: 0;
+    }
+
+    header {
+      background-color: #1a1a1a;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+    }
+
+    nav a {
+      color: #e5e5e5;
+      margin-left: 20px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #DC143C;
+    }
+
+    h2 {
+      text-align: center;
+      color: #DC143C;
+      margin: 40px 0;
+    }
+
+    .project-list {
+      max-width: 900px;
+      margin: auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #333;
+      text-align: center;
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: #DC143C;
+    }
+
+    button {
+      background-color: #DC143C;
+      border: none;
+      padding: 8px 16px;
+      color: #fff;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #DC143C;
+    }
+
+    footer {
+      background-color: #1a1a1a;
+      color: #aaa;
+      text-align: center;
+      padding: 15px;
+      margin-top: 50px;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="tentang.html">Tentang Saya</a>
+    <a href="portofolio.html">Portofolio</a>
+  </nav>
+</header>
+
+<h2>Project Saya</h2>
+
+<div class="project-list">
+  <div class="card">
+    <img src="yt.jpg" width="50px">
+    <button><a href="https://youtu.be/8lyLABjpF1A?si=N8-byKvZU93gL1HY">lihat detail</a></button>
+  </div>
+  <div class="card">
+    <img src="tt.jpg" width="50px">
+    <button><a href="https://www.tiktok.com/@devito68?_r=1&_t=ZS-91u4nz3ZrEY">lihat detail</a></button>
+  </div>
+  <div class="card">
+    <img src="ig.jpg" width="50px">
+    <button><a href="https://www.instagram.com/dvitoabriansyh_?igsh=MWYxOTMxY3o1d2U5aA==">lihat detail</a></button>
+  </div>
+  <div class="card">
+    <img src="wa.jpg" width="50px">
+    <button><a href="https://whatsapp.com/channel/0029Va4K0PZ5a245NkngBA2M">lihat detail</a></button>
+  </div>
+</div>
+
+<footer>
+  ©️ Devito Abrian Syah
+</footer>
+
+</body>
+</html>
